@@ -1,0 +1,33 @@
+comandos_git.txt
+Comandos básicos de Git — Definiciones y ejemplos
+
+1. git --version
+Definición breve: Muestra la versión instalada de Git.
+Ejemplo de uso:
+git --version
+
+2. git init
+Definición breve: Inicializa un repositorio en la carpeta actual.
+Ejemplo de uso:
+git init
+
+3. git add
+Definición breve: Agrega cambios al área de preparación (staging).
+Ejemplo de uso:
+git add .    # agrega todos los archivos
+git add archivo.txt   # agrega un archivo específico
+
+4. git commit
+Definición breve: Registra los cambios preparados con un mensaje descriptivo.
+Ejemplo de uso:
+git commit -m "Primer commit: agregar README y archivos iniciales"
+
+5. git status
+Definición breve: Muestra el estado del repositorio (qué archivos están sin seguimiento, staged, modificados, etc.).
+Ejemplo de uso:
+git status
+
+# Flujo típico
+git add .
+git commit -m "mensaje descriptivo"
+git status

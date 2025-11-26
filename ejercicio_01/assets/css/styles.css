@@ -1,0 +1,35 @@
+h1 {
+    background-color: red;
+}
+h1 {
+    text-align: center;
+}
+body {
+    background-color: lightblue;
+}
+    h1 {
+    background-color: red;
+}
+p {
+    background-color: red;
+}
+section {
+    background-color: red;
+}
+article {
+    background-color: red;
+}
+aside {
+    background-color: red;
+}
+footer {
+    background-color: red;
+}
+img {
+    width: 400px;
+    height: 300px;
+}
+img {
+    display: block;
+    margin: auto;
+}
